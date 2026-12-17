@@ -2091,7 +2091,7 @@ const auctionEndingSoonEmail = async (
 const paymentSuccessEmail = async (user, auction, paymentAmount) => {
   try {
     const info = await transporter.sendMail({
-      from: `"PlaneVault" <${process.env.EMAIL_USER}>`,
+      from: `"speedways" <${process.env.EMAIL_USER}>`,
       to: user.email,
       subject: `Payment Confirmed - ${auction.title}`,
       html: `
@@ -2112,7 +2112,7 @@ const paymentSuccessEmail = async (user, auction, paymentAmount) => {
                         <div class="confirmation">
                             <img src="${
                               process.env.FRONTEND_URL
-                            }/logo.png" alt="PlaneVault Logo" class="logo">
+                            }/logo.png" alt="speedways Logo" class="logo">
                             <h2>✅ Payment Successful</h2>
                             <p>Your payment has been processed successfully</p>
                         </div>
@@ -2558,9 +2558,9 @@ const welcomeEmail = async (user) => {
 // const verificationEmail = async (user, verificationUrl) => {
 //     try {
 //         const info = await transporter.sendMail({
-//             from: `"PlaneVault" <${process.env.EMAIL_USER}>`,
+//             from: `"speedways" <${process.env.EMAIL_USER}>`,
 //             to: user.email,
-//             subject: `Verify Your PlaneVault Account`,
+//             subject: `Verify Your speedways Account`,
 //             html: `
 //                 <!DOCTYPE html>
 //                 <html>
@@ -2582,7 +2582,7 @@ const welcomeEmail = async (user) => {
 
 //                         <p>Dear <strong>${user.firstName || user.username}</strong>,</p>
 
-//                         <p>Thank you for registering with PlaneVault! To complete your registration and access all features, please verify your email address.</p>
+//                         <p>Thank you for registering with speedways! To complete your registration and access all features, please verify your email address.</p>
 
 //                         <p style="text-align: center; margin: 25px 0;">
 //                             <a href="${verificationUrl}" class="cta-button">Verify Email Address</a>
@@ -2595,7 +2595,7 @@ const welcomeEmail = async (user) => {
 //                         <p>If the button doesn't work, copy and paste this link into your browser:</p>
 //                         <p><a href="${verificationUrl}">${verificationUrl}</a></p>
 
-//                         <p>If you didn't create an account with PlaneVault, please ignore this email.</p>
+//                         <p>If you didn't create an account with speedways, please ignore this email.</p>
 //                     </div>
 //                 </body>
 //                 </html>
